@@ -4272,7 +4272,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
-hash = "68049984dbab775a6e7e892b93edc724fd0df464143600eb5ac1e99d44005a56"
+hash = "52686570d439b0a6931ba83cc8f943b235742d58d6aa77536379f7cf0950c8f2"
 metafile = true
 
 [[files]]
@@ -4437,7 +4437,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "942b1cbf71f90fc2960e070bc67e991dfe68c7dda60b9cd3a3be1913add52410"
+hash = "97a0aa0bfbad2bc5ae3e3454033df72c54b0e3ad45b95ecde451804a77a9eb0b"
 metafile = true
 
 [[files]]
