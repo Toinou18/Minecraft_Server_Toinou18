@@ -1,13 +1,13 @@
 name = "Create Train Parts"
-filename = "create_train_parts-0.6.1-1.20.1-6.0.8-291.jar"
+filename = "create_train_parts-0.6.0-1.20.1-6.0.8-291.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/h0bu4oDk/versions/3mxx7hco/create_train_parts-0.6.1-1.20.1-6.0.8-291.jar"
+url = "https://cdn.modrinth.com/data/h0bu4oDk/versions/5bQJUq4y/create_train_parts-0.6.0-1.20.1-6.0.8-291.jar"
 hash-format = "sha512"
-hash = "9125f4f082e7c5bf32b55d3eb03d9ce82db7e80b6ee4cf77ac8a80ff6ba9f26dc083c9885b2e4124f7e44ceb99187c3bd18cbe963291872280cebf01a4936133"
+hash = "7fccd24c5e24c130c253d787743c419bd718c9db1236383a8dbf53310ad126076461b4074fcacd23327bf6e0991bcc59a87404beb4e080c63b4978daeabdb4e0"
 
 [update]
 [update.modrinth]
 mod-id = "h0bu4oDk"
-version = "3mxx7hco"
+version = "5bQJUq4y"
