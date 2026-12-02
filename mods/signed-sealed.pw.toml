@@ -1,13 +1,13 @@
 name = "Signed & Sealed"
-filename = "signed-and-sealed-forge-1.20.1-2.5.2.jar"
+filename = "signed-and-sealed-forge-1.20.1-2.6.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "25f6982bcdd8544c58d67e02b50078d29fa949cf"
+hash = "bf09bb2a137d64c4fe0e06f7f34fc7759189f9ae"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9584967
+file-id = 9824240
 project-id = 1758519

@@ -1,13 +1,13 @@
 name = "Create: Tramways"
-filename = "tramways-0.4.0-mc1.20.1-forge-22.jar"
 side = "both"
+filename = "tramways-0.4.0-mc1.20.1-forge-22.jar"
+pin = true
 
-[download]
-url = "https://cdn.modrinth.com/data/2CBZHBHo/versions/oX8UUh0l/tramways-0.4.0-mc1.20.1-forge-22.jar"
-hash-format = "sha512"
-hash = "0c7d840d3bbfe9efd0edfebec6edd5650ff51b65832bac1b680271a5691555f40cce43e85d3f343be4297e5bb64b350b1cbdfeb538ad115fe6b1be1724045f96"
-
-[update]
 [update.modrinth]
 mod-id = "2CBZHBHo"
 version = "oX8UUh0l"
+
+[download]
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/2CBZHBHo/versions/oX8UUh0l/tramways-0.4.0-mc1.20.1-forge-22.jar"
+hash = "0c7d840d3bbfe9efd0edfebec6edd5650ff51b65832bac1b680271a5691555f40cce43e85d3f343be4297e5bb64b350b1cbdfeb538ad115fe6b1be1724045f96"
