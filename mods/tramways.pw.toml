@@ -1,7 +1,6 @@
 name = "Create: Tramways"
 side = "both"
 filename = "tramways-0.4.0-mc1.20.1-forge-22.jar"
-pin = true
 
 [update.modrinth]
 mod-id = "2CBZHBHo"
