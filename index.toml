@@ -4436,6 +4436,11 @@ hash = "d921175a82cf60e7ebaa7f014f924b77a2f5ace44e81b309dc996c4c55b7455b"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "942b1cbf71f90fc2960e070bc67e991dfe68c7dda60b9cd3a3be1913add52410"
+metafile = true
+
+[[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
 hash = "7c7410574d7ca982efff1e36b554dc4ec6c01ead9486899b745a73a7154b561f"
 metafile = true
