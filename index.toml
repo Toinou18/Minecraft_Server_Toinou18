@@ -4272,7 +4272,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
-hash = "3124e5128422de1be1176a7e0edb61ecd67299f71e5d56c0dcbec9c495ae90f8"
+hash = "68049984dbab775a6e7e892b93edc724fd0df464143600eb5ac1e99d44005a56"
 metafile = true
 
 [[files]]
@@ -4337,7 +4337,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "42748981d4b0872a2f60bf62c4294e7d8530ca737ab2dc36c523cd7e517cf2d3"
+hash = "cecd0fc2c3ca5bff80c0b2d9d3aa115b5176e509eec4c9d7b033c9c150624aab"
 metafile = true
 
 [[files]]

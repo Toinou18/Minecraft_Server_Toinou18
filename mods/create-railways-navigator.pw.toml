@@ -1,13 +1,13 @@
 name = "Create Railways Navigator"
-filename = "createrailwaysnavigator-0.10.1-beta+mc1.20.1-C6-forge.jar"
+filename = "createrailwaysnavigator-forge-1.20.1-beta-0.10.0-C6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Dq3STxps/versions/nnup2cL8/createrailwaysnavigator-0.10.1-beta%2Bmc1.20.1-C6-forge.jar"
-hash-format = "sha512"
-hash = "3a1338635bde5d6b39ed67b8e9c128b5fffee893bad611d4b8ebfee920b60e97d60bd1ec95e2798e879a1853206873a07a9f75b3ce4538508a80491f3698ad01"
+hash-format = "sha1"
+hash = "594f9d0db8ab40b48d0e339dfcffa3f22b3beb05"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "Dq3STxps"
-version = "nnup2cL8"
+[update.curseforge]
+file-id = 8974238
+project-id = 935929
