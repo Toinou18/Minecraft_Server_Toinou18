@@ -1,13 +1,13 @@
 name = "DragonLib"
-filename = "dragonlib-3.1.0-beta.2+mc1.20.1-forge.jar"
+filename = "dragonlib-3.0.29+mc1.20.1-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/sbIsGaOV/versions/cp8Odv9Z/dragonlib-3.1.0-beta.2%2Bmc1.20.1-forge.jar"
+url = "https://cdn.modrinth.com/data/sbIsGaOV/versions/uTj9SemI/dragonlib-3.0.29%2Bmc1.20.1-forge.jar"
 hash-format = "sha512"
-hash = "380e61f7f4ecf8cbf0750e5a414b7c8ffddb472a678024633be0846bccd8552d72bfdb140884d32cb9e415307e25d79c13dbcaeb33521049a79eae6182840d6f"
+hash = "38aaa961a70ce1c1943476bfddeae0268ccf9f3cb9a7eed9fff6a94e690f59e90c3b4c0060bab8397ce09d815c3262221a28bfce4539894f56547f2bffbf7050"
 
 [update]
 [update.modrinth]
 mod-id = "sbIsGaOV"
-version = "cp8Odv9Z"
+version = "uTj9SemI"
