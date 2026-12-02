@@ -6,11 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-<<<<<<< HEAD
-hash = "0f15f009b0794ab7f5e2b99071e03b9b43c1b5e949d11b3f6759088c11b0bc96"
-=======
-hash = "a32f216691b98d3f161cce3706797ad4ad415ddc4dd1011036f12b2d3dd14f47"
->>>>>>> parent of 15e89b6 (update mods)
+hash = "8f1daf309c844a2c6e968ab93ef3b5c2a171c2a78de84d35b5b89ef19746ab8f"
 
 [versions]
 forge = "47.4.16"
