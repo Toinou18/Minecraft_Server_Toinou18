@@ -1,16 +1,16 @@
 name = "Create: Cyber Goggles"
-filename = "CreateCyberGoggles-1.20.1-7.2.3-Forge.jar"
+filename = "create_cyber_goggles-1.20.1-7.2.4-forge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/TlQAWQCY/versions/HaKiNUMI/CreateCyberGoggles-1.20.1-7.2.3-Forge.jar"
+url = "https://cdn.modrinth.com/data/TlQAWQCY/versions/GE056rqs/create_cyber_goggles-1.20.1-7.2.4-forge.jar"
 hash-format = "sha512"
-hash = "a7be2c3b86f96eb4a4054a0931aa9e87c3366bf53383c0618e5147d712f940ee0b3781bd626429a3fd3fe4f7b95baaa5099deaf1baef18a040371d7744930bed"
+hash = "eb44781e4bbf9fbdb5ab8ec24f23008fec335ec53ce6534edcc2dfa2916197844aa837f8b3619d1ca5b2b2d140908c7fef8559ca009301042fae5a55a9ef8452"
 
 [update]
 [update.modrinth]
 mod-id = "TlQAWQCY"
-version = "HaKiNUMI"
+version = "GE056rqs"
 
 [option]
 optional = true

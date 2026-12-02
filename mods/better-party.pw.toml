@@ -1,13 +1,13 @@
 name = "Better Party"
-filename = "better-party-forge-1.20.1-1.1.9.jar"
+filename = "better-party-forge-1.20.1-1.2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qHdVMcp2/versions/fuVPa4CK/better-party-forge-1.20.1-1.1.9.jar"
+url = "https://cdn.modrinth.com/data/qHdVMcp2/versions/irdFmHkq/better-party-forge-1.20.1-1.2.0.jar"
 hash-format = "sha512"
-hash = "1cdd7757f6548d05423c8246112c85c4aad5e87afad4dc54d24361e8dfc757f9540286270abd09a9b8953e1c8697792a4c77a242559a6430ad1f136bd731c4ef"
+hash = "2363e3d3362834ced92fadac2354b22c7b3b6ae56d98a984b24656635126f3d7e5dc287d00b6ec27fe2c292e05c80c6253bad8b1c7e0081576b166be7d46d88c"
 
 [update]
 [update.modrinth]
 mod-id = "qHdVMcp2"
-version = "fuVPa4CK"
+version = "irdFmHkq"
