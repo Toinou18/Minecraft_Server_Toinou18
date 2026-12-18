@@ -1,13 +1,13 @@
 name = "WTHIT Forge Edition"
-filename = "wthit-1.20.1-forge-8.21.2.jar"
+filename = "wthit-1.20.1-forge-8.22.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4f29b58fd79302a4c9efd17a4bf26d46e1534e4e"
+hash = "d2a7cd6f5206388a34feca14e2a3ac1dfa472a90"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9503947
+file-id = 10094545
 project-id = 455982
