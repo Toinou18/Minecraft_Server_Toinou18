@@ -4292,7 +4292,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-train-parts.pw.toml"
-hash = "f6f0fd6aaf7826b4030b895f7bb5de4fde2257c3d3581323d9a6894661d2302b"
+hash = "d76433016a546a04e8d3b419cab5beecf25719503ed32ed695d1baa1d5bb123b"
 metafile = true
 
 [[files]]
