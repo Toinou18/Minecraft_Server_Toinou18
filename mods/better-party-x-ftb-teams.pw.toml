@@ -1,13 +1,13 @@
 name = "Better Party X FTB Teams"
-filename = "better_party_ftb_teams-forge-1.20.1-1.0.2.jar"
+filename = "better_party_ftb_teams-forge-1.20.1-1.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WFWJ2H8D/versions/IlANRpz1/better_party_ftb_teams-forge-1.20.1-1.0.2.jar"
+url = "https://cdn.modrinth.com/data/WFWJ2H8D/versions/EraIWzOV/better_party_ftb_teams-forge-1.20.1-1.0.3.jar"
 hash-format = "sha512"
-hash = "5c9960d8d2e0fb9cf3966d302ae7826d323406e3688dced026d1f5690c8f3cba07cd09880c202024a6aa0c8522ec8a72f8bebb30d0b5387e57ff7cd5fac8cbb6"
+hash = "f849428a33c756d3b4088d24b04823edcb782b580bd0c28d3425457f10b274a9ac887c6e7557f254f52cfa852d950c8355d13ebe28b41880c5c13cbc15832cac"
 
 [update]
 [update.modrinth]
 mod-id = "WFWJ2H8D"
-version = "IlANRpz1"
+version = "EraIWzOV"
