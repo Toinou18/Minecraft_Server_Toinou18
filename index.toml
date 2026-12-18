@@ -4521,11 +4521,6 @@ hash = "7d9275412f2eaca9443342197d7a7e9e790397fb621f2193595c98e070646504"
 metafile = true
 
 [[files]]
-file = "mods/tramways.pw.toml"
-hash = "3cd667864bb4ed9d76ad5ed6302346dc37c60a4b5809a7b7452616415e8243c0"
-metafile = true
-
-[[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "cf6d5799110d948ce431c6661b4ec801b6f25558d9248ff3623ea7107a996c11"
 metafile = true
