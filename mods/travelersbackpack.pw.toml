@@ -1,13 +1,13 @@
 name = "Traveler's Backpack"
-filename = "travelersbackpack-forge-1.20.1-9.1.61.jar"
+filename = "travelersbackpack-forge-1.20.1-9.1.59.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rlloIFEV/versions/GqbjKYf6/travelersbackpack-forge-1.20.1-9.1.61.jar"
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/8kZkQPdx/travelersbackpack-forge-1.20.1-9.1.59.jar"
 hash-format = "sha512"
-hash = "cf665f6128eb0157de470eb987e854ecacd05c9f5f52ae6d83f3206e6bf2c8032c99deb9d5e7ea44e8fb25d87890b3abb41fd84074adb7f17602923373101d13"
+hash = "d60c9ac82c739fd6b12c93279400c5439055db1410f32dda62cf4bf29ba37c6804ac537621f9c51129b91f36db0efad0cdaff5a8f77e8fc671757f1a786a105f"
 
 [update]
 [update.modrinth]
 mod-id = "rlloIFEV"
-version = "GqbjKYf6"
+version = "8kZkQPdx"
