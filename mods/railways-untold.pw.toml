@@ -1,0 +1,13 @@
+name = "Railways Untold"
+filename = "railwaysuntold-1.20.1-forge-1.2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R7r9n6Wu/versions/GXMCdmKA/railwaysuntold-1.20.1-forge-1.2.4.1.jar"
+hash-format = "sha512"
+hash = "05355f08162ffc282141f9d0381f7f43a53cbe1417f161ba82835f09dc80d45f9052ae0dc1280a3db7d5999e6eff3455a0d93ee9178030c831c0d6fce3eb10a6"
+
+[update]
+[update.modrinth]
+mod-id = "R7r9n6Wu"
+version = "GXMCdmKA"

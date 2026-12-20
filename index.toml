@@ -4172,7 +4172,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
+hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
@@ -4478,6 +4478,11 @@ metafile = true
 [[files]]
 file = "mods/railway-evolution.pw.toml"
 hash = "858a3481854768f5c30446ce51ba412d5bded070afd33e2e3fe65e8fa4cde665"
+metafile = true
+
+[[files]]
+file = "mods/railways-untold.pw.toml"
+hash = "8fb485ec81c58e7d9aa01a722a029701beda9c65707d2479ddcf2ee9395a5373"
 metafile = true
 
 [[files]]
